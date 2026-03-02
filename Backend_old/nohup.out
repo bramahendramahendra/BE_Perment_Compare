@@ -1,0 +1,130 @@
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+signal: interrupt
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+signal: interrupt
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+{2023-04-05 2023-04-20 00130596 2023-04-04 14:50:19}
+signal: killed
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"001","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"002","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"001","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"002","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"012","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"016","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+&{POST http://172.18.136.165:81/PerfMgmt/getDataKPI HTTP/1.1 1 1 map[] {{"ID_KPI":"001","KUARTAL":"TW3","TAHUN":"2024"}} 0x6eb520 47 [] false 172.18.136.165:81 map[] map[] <nil> map[]   <nil> <nil> <nil> 0xc0000240a0}
+signal: killed
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+signal: killed
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+signal: killed
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+{2023-04-05 2023-04-20 00130596 2023-04-04 14:50:19}
+{2023-05-01 2024-12-31 00131809 2024-07-01 16:24:11}
+{2023-05-01 2024-12-31 00131809 2024-07-01 16:24:11}
+{2023-05-01 2024-12-31 00131809 2024-07-01 16:24:11}
+{2023-05-01 2024-12-31 00131809 2024-07-01 16:24:11}
+signal: killed
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678
+starting API BRIPERMENT
+
+   ____    __
+  / __/___/ /  ___
+ / _// __/ _ \/ _ \
+/___/\__/_//_/\___/ v4.2.2
+High performance, minimalist Go web framework
+https://echo.labstack.com
+____________________________________O/_______
+                                    O\
+⇨ http server started on [::]:5678

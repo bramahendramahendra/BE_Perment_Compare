@@ -1,0 +1,84 @@
+======================================================
+/* CATATAN DATABASE */
+======================================================
+
+-- ----------------------------
+-- Table structure for mst_challenge
+-- ----------------------------
+DROP TABLE IF EXISTS `mst_challenge`;
+CREATE TABLE `mst_challenge` (
+  `id_challenge` int NOT NULL AUTO_INCREMENT,
+  `nama_challenge` varchar(255) DEFAULT NULL,
+  `desc_challenge` varchar(1000) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `tahun` char(4) DEFAULT NULL,
+  `triwulan` char(3) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `entry_user` varchar(100) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT '',
+  `entry_name` varchar(100) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT '',
+  `entry_time` datetime DEFAULT NULL,
+  PRIMARY KEY (`id_challenge`)
+) ENGINE=InnoDB AUTO_INCREMENT=28 DEFAULT CHARSET=utf8;
+
+-- ----------------------------
+-- Table structure for mst_method_use
+-- ----------------------------
+DROP TABLE IF EXISTS `mst_method_use`;
+CREATE TABLE `mst_method_use` (
+  `id_method_use` int NOT NULL AUTO_INCREMENT,
+  `nama_method` varchar(100) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT '',
+  `desc_method` varchar(1000) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT '',
+  `tahun` char(4) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `triwulan` char(3) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `entry_user` varchar(8) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT '',
+  `entry_name` varchar(100) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT '',
+  `entry_time` datetime DEFAULT NULL,
+  PRIMARY KEY (`id_method_use`)
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8;
+
+-- ----------------------------
+-- Table structure for mst_setting_qualifier_divisi
+-- ----------------------------
+DROP TABLE IF EXISTS `mst_setting_qualifier_divisi`;
+CREATE TABLE `mst_setting_qualifier_divisi` (
+  `id_mst_divisi` int NOT NULL AUTO_INCREMENT,
+  `kostl` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `kostl_tx` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `tahun` varchar(255) DEFAULT NULL,
+  `entry_user` varchar(8) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `entry_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  `entry_time` datetime DEFAULT NULL,
+  PRIMARY KEY (`id_mst_divisi`)
+) ENGINE=InnoDB AUTO_INCREMENT=26 DEFAULT CHARSET=utf8;
+
+-- ----------------------------
+-- Table structure for mst_setting_qualifier_divisi_detail
+-- ----------------------------
+DROP TABLE IF EXISTS `mst_setting_qualifier_divisi_detail`;
+CREATE TABLE `mst_setting_qualifier_divisi_detail` (
+  `id_qualifier_divisi` int NOT NULL AUTO_INCREMENT,
+  `id_qualifier` int DEFAULT '0',
+  `kostl` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT '',
+  PRIMARY KEY (`id_qualifier_divisi`)
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8;
+
+======================================================
+/* CATATAN DATABASE */
+======================================================
+
+======================================================
+/* CATATAN FILE */
+======================================================
+/usr/local/work/src/api/struct
+- Response.go
+
+/usr/local/work/src/api/briperment/models
+- M_method_use.go
+- M_challenge.go
+- M_setting_divisi.go
+
+/usr/local/work/src/api/briperment/controllers
+- C_method_use.go
+- C_challenge.go
+- C_setting_divisi.go
+
+/usr/local/work/src/api/briperment/helpers
+- main_helper.go
